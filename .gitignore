@@ -1,0 +1,13 @@
+.ia/
+.venv/
+.vscode/
+.env*
+data/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.coverage
+*.pt
+*.h5
+*.csv
+*.parquet

@@ -1,0 +1,12 @@
+numpy
+pandas
+pyarrow
+pydantic>=2,<3
+httpx
+tenacity
+torch
+pytest
+pytest-cov
+mypy
+pandas-stubs
+pillow

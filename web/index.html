@@ -1,0 +1,8 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tinta · Lector óptico</title><link rel="stylesheet" href="styles.css">
+<header><strong>▧ Tinta</strong><span>Laboratorio de lectura óptica</span></header>
+<main><h1>Lector de inventario<span>.</span></h1><p>Dibuja el código o carga una foto recortada de la fila numérica. Separa las cifras y usa tinta oscura sobre fondo claro.</p>
+<section class="desk"><article><h2>Mesa de lectura</h2><p>Modelo: <a href="?modelo=uci">UCI original</a> · <a href="?modelo=fotos">Ajustado con fotos</a></p><canvas id="pad" width="800" height="280" aria-label="Zona de dibujo"></canvas><div class="actions"><label>Cargar imagen<input type="file" id="file" accept="image/*"></label><button id="split" hidden>Marcar separaciones</button><button id="clear">Borrar</button></div><p id="status" role="status">Cargando el lector…</p></article>
+<article class="result"><h2>Código leído</h2><div id="digit">—</div><p id="confidence">Sin lectura</p><div id="bars"></div><form id="feedback" hidden><label for="correct">Código correcto</label><input id="correct" type="text" inputmode="numeric" autocomplete="off" placeholder="Ej.: 0045" required><button>Aprender corrección</button></form></article></section>
+<section><h2>Archivo de muestras</h2><p>Selecciona una imagen manuscrita del conjunto de prueba UCI.</p><div id="samples"></div></section>
+<section><h2>Cuaderno de entrenamiento</h2><p id="metrics"></p><canvas id="chart" width="800" height="120" aria-label="Pérdida por época"></canvas><small>● Entrenamiento　<span>● Validación</span>　·　Pérdida por época</small></section></main>
+<script src="tf.min.js"></script><script src="app.js"></script></html>
